@@ -58,7 +58,29 @@ The deck comes in two versions: the first is kanji oriented (it has only the wor
 
 I would personally recommend to not read the example sentence before attempting to recall the word’s meaning, in order to avoid memorizing the sentence instead of the word. It goes without saying that you are much more likely to be able to recall the word’s meaning and reading "in the wild" if you can recall it without having to see the example sentence. But this doesn’t mean the example sentences are useless, because they can help you understand how the word is used in context and its grammatical role. Additionally, the sentence can serve as a mnemonic if you are able to associate the sentence with the word and recall the sentence (from memory) when you see the word, serving as a reminder for the word’s meaning.
 
-To remove the front sentence go to **Tools** -> **Manage Note Type** - > select **Manabi** from the list -> **Cards** -> and in **Front Template** remove the line that contains `{Sentence}` (or `{furigana:Sentence Furigana}` in the kana deck).
+### Customizing the Deck
+To remove the front sentence go to **Tools** -> **Manage Note Type** - > select **Manabi** from the list -> **Cards** -> and in **Front Template** remove the line that contains `{Sentence}` (or `{furigana:Sentence Furigana}` in the kana deck), or copy-paste the following code:
+```CSS
+<div lang="ja">
+{{furigana:Word}}<br>
+<br>
+</div>
+```
+In addition, you can convert the deck into an audio deck to train your listening ability, or reverse the cards to practice recalling the Japanese word from the English definition (Anki also supports typing input to test your answer).
+To make the cards audio-only on the front, copy-paste the following into the **Front Template**:
+```CSS
+<div lang="ja">
+{{Word Audio}}
+<br>
+```
+If you want to have the sentence audio instead just change the field into `{{ Sentence Audio}}`, or put both: `{{Word Audio}}{{Sentence Audio}}`
+Practicing active recall of the target-language vocabulary (in this case Japanese) is known to be more effective method for learning the words, particularly to be able to recall them during output. The downside is that it’s harder and more challenging than passive recognition, and it doesn’t train kanji recognition.
+If you wish to practice active recall only and display only the English definition on the front, copy-paste the following into the **Front Template**:
+```CSS
+<div lang="ja">
+{{Word Meaning}}
+<br>
+```
 
 ### Pitch Accent
 
