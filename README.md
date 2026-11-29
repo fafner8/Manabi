@@ -64,7 +64,6 @@ To remove the front sentence go to **Tools** -> **Manage Note Type** - > select 
 <div lang="ja">
 {{furigana:Word}}<br>
 <br>
-</div>
 ```
 In addition, you can convert the deck into an audio deck to train your listening ability, or reverse the cards to practice recalling the Japanese word from the English definition (Anki also supports typing input to test your answer).
 To make the cards audio-only on the front, copy-paste the following into the **Front Template**:
