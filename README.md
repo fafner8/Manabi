@@ -73,7 +73,7 @@ To make the cards audio-only on the front, copy-paste the following into the **F
 {{Word Audio}}
 <br>
 ```
-If you want to have the sentence audio instead just change the field into `{{ Sentence Audio}}`, or put both: `{{Word Audio}}{{Sentence Audio}}`
+If you want to have the sentence audio instead just change the field into `{{Sentence Audio}}`, or put both: `{{Word Audio}}{{Sentence Audio}}`
 Practicing active recall of the target-language vocabulary (in this case Japanese) is known to be more effective method for learning the words, particularly to be able to recall them during output. The downside is that it’s harder and more challenging than passive recognition, and it doesn’t train kanji recognition.
 If you wish to practice active recall only and display only the English definition on the front, copy-paste the following into the **Front Template**:
 ```CSS
