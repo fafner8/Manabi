@@ -63,8 +63,6 @@ To remove the front sentence go to **Tools** -> **Manage Note Type** - > select 
 ```CSS
 {{furigana:Word}}
 ```
-(or paste `{furigana:Sentence Furigana}` in the kana deck)
-
 In addition, you can convert the deck into an audio deck to train your listening ability, or reverse the cards to practice recalling the Japanese word from the English definition (Anki also supports typing input to test your answer).
 To make the cards audio-only on the front, delete the old code and copy-paste the following into the **Front Template**:
 ```CSS
