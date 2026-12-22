@@ -100,7 +100,7 @@ The field is disabled by default and needs to be added manually. To enable the f
 
 You can put the field anywhere in the card, for example under the notes or the kanji word itself.
 
-In version 2.0 of the deck an entirely new radical/component system has been added (KANJIDIC2 was used before), largely based on Wanikani, but with modified component labels to better reflect the traditional names of the radicals.
+In version 2.0 of the deck an entirely new radical/component system has been added (JMdict was used before), largely based on Wanikani, but with modified component labels to better reflect the traditional names of the radicals.
 
 # Why this deck was created, and how it differs from other core decks
 
@@ -127,8 +127,6 @@ I addition, Kaishi’s notetypes and formatting were reused, with some modificat
 Nothing in this deck is AI generated, except when I relied on AI to help me build various python scripts for ordering the cards, generating furigana and proofing. The furigana was generated using Mecab + UniDic + JMdict (and then checked and proofed). 
 
 The pitch accent graphs were generated using data imported from the NHK pitch dictionary. Kaishi pitch data was used for proofing. When choosing the correct pitch accent to match the audio for words that have more than one possible pitch accent, I used spectrograms to visually verify the pitch in the audio.
-
-The kanji radical lists were generated using JMdict.
 
 I’m the only person who’s been involved in making this deck (aside from small consultations), so if you wish to volunteer to help me further proof the deck you can contact me at fafner1988@gmail.com 
 
