@@ -86,7 +86,7 @@ There’s an optional field `{Pitch Number}` (that has to be added manually) whe
 
 ### Parts of Speech
 
-All words include POS labels (including verb transitivity) that have to be enabled manually to appear on the cards. Add `Part of Speech` field to the front or/and back of the card template. 
+All words include POS labels (including verb transitivity) that have to be enabled manually to appear on the cards. Add `{Part of Speech}` field to the front or/and back of the card template. 
 
 The POS labels have been imported from [LingoDew core decks](https://www.lingodew.com/anki/) but with many corrections and modifications.
 
