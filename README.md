@@ -6,7 +6,7 @@ Note: the deck is not affiliated with any other project or resource called Manab
 
 **Note on updating from versions of the deck older than v1.5**: due to a mistake I made, updating versions of the deck older than v1.5 from the .apkg file results in card duplication (and I sincerely apologize for this). You can either ignore the newest updates because they mostly change very small mistakes (the only major update was v1.3 that fixed some audio that didn’t work on iOS, and v1.7 added pitch accent graphs), or you can update the deck by manually importing the CSV file from the main branch.
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V8B125XP5W)
+[![ko-fi]()](https://ko-fi.com/V8B125XP5W)
 
 # Manabi 2.7k highlights
 
@@ -102,7 +102,7 @@ You can put the field anywhere in the card, for example under the notes or the k
 
 In version 2.0 of the deck an entirely new radical/component system has been added (KANJIDIC2 was used before), largely based on Wanikani, but with modified component labels to better reflect the traditional names of the radicals.
 
-## Why this deck was created, and how it differs from other core decks
+# Why this deck was created, and how it differs from other core decks
 
 [Kaishi 1.5k](https://github.com/donkuri/kaishi) is currently the most popular beginner deck (and deservedly so), but although it’s very well-put together, it still falls short in several respects which I believe justified making yet another core deck (see below). For this reason, the deck is not just a fork or expansion of Kaishi but was built from scratch, with everything being newly reordered, and a lot of added new sentences and audio from sources that weren’t used by Kaishi (including in the first 1.5k words). There’s still naturally a lot of overlap with Kaishi because the deck, just like Kaishi, draws from the same pool of sentences from the core 6k & Tango decks (which ultimately come from the iKnow website) since they have high quality audio recordings by professional voice actors.
 
@@ -116,7 +116,7 @@ To my knowledge, the creators of Kaishi relied on a single frequency list (JPDB)
 
 Another relatively small issue in Kaishi is poor audio quality for some words and sentences. I tried to find better audio recordings whenever possible, and particularly word audio was carefully selected from the best available sources, improving upon the audio in Kaishi for a large number of words.
 
-## How this deck was made
+# How this deck was made
 
 The majority of the sentences and audio used in the deck come from the old core 2k6k decks (which originate from the iKnow website). Additional sentences came from multiple other decks taken found in ankiweb (credited below), and occasionally anime and video games. The basic vocabulary selection and English translations were taken from the core 6k and [Kaishi 1.5k](https://github.com/donkuri/kaishi) decks. This however was only the starting point and the selection of vocabulary was greatly expanded using other sources like frequency lists. The English translation were in many cases improved when needed, primarily by consulting Jisho. The final ordering of the cards is a result of complicated balancing between frequency ranking and constrains from available example sentences for a given vocab.
 
