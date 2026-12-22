@@ -84,6 +84,14 @@ Some words have two or more possible pitch accents, either because of grammar or
 
 There’s an optional field `{Pitch Number}` (that has to be added manually) where alternate pitch pronunciations are included for words where such exist, indicated by the NHK pitch dictionary number notation.
 
+### Parts of Speech
+
+All words include POS labels (including verb transitivity) that have to be enabled manually to appear on the cards. Add `Part of Speech` field to the front or/and back of the card template. 
+
+The POS labels have been imported from [LingoDew core decks](https://www.lingodew.com/anki/) but with many corrections and modifications.
+
+Many Japanese words can have different grammatical uses and therefore fall under multiple POS classifications. I tried to indicate only the most common uses and leave out the more obscure or archaic ones which are often listed in dictionaries.
+
 ### Kanji Radicals
 
 The field is disabled by default and needs to be added manually. To enable the field, add `{Kanji Radicals}` to the back template of the card, for example: (adjust font size if needed)
