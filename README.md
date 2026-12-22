@@ -38,7 +38,7 @@ Card front of the kana deck:
 
 <img width="490" height="309" alt="manabi kana front" src="https://github.com/user-attachments/assets/1bab8369-602d-4cfc-a886-73edff009675" />
 
-## How to use this deck
+# How to use this deck
 
 For people who finished Kaishi 1.5k there is a special tag `Kaishi_word` that allows to select all the words that are in Kaishi and suspend them in bulk. Go to **Browse** -> open ‘tags’ -> select `Kaishi_word` -> select all the filtered cards and click **Toggle Suspend** or ctrl+j.
 
@@ -58,7 +58,7 @@ The deck comes in two versions: the first is kanji oriented (it has only the wor
 
 I would personally recommend to not read the example sentence before attempting to recall the word’s meaning, in order to avoid memorizing the sentence instead of the word. It goes without saying that you are much more likely to be able to recall the word’s meaning and reading "in the wild" if you can recall it without having to see the example sentence. But this doesn’t mean the example sentences are useless, because they can help you understand how the word is used in context and its grammatical role. Additionally, the sentence can serve as a mnemonic if you are able to associate the sentence with the word and recall the sentence (from memory) when you see the word, serving as a reminder for the word’s meaning.
 
-## Customizing the Deck
+# Customizing the Deck
 To remove the front sentence go to **Tools** -> **Manage Note Type** - > select **Manabi** from the list -> **Cards** -> and in **Front Template** delete the old code and copy-paste the following code:
 ```CSS
 {{furigana:Word}}
